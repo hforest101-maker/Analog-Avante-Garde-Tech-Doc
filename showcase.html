@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showcase</title>
+  <link rel="icon" type="image/x-icon" href="/images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Code Showcase</h1>
+    <p>Hover over the images to see how they were made :)</p>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="class.html">Class</a>
+      <a href="glitch.html">Glitch</a>
+      <a href="showcase.html">Showcase</a>
+      <a href="webBuild.html">Web Build</a>
+    </nav>
+  </header>
+<br>
+  <main>
+    <h2>Glitched images in Hexed.it</h2>
+    <div class="gallery">
+      <div class="card">
+        <img src="Image Playground/Avengers1.jfif" alt="Avengers image">
+        <div class="content">
+          <h3>Avengers</h3>
+          <p>This image of the Avengers was altered by replacing random strings of code until it looked cool.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="Image Playground/Avengers2.jfif" alt="Glitched Ironman image" style="max-height: 500%;">
+        <div class="content">
+          <h3>Ironman</h3>
+          <p>This used to be Ironman! I deleted portions of the code and replaced them with quotes.</p>
+        </div>
+      </div>
+    </div>
+
+  <section class="bitmap-section">
+    <h2>Bitmap Images Created in Notes</h2>
+    <p>
+      Using 0s and 1s (for black and white) or rgb codes (for color) in a pixel art grid, 
+      you can create full pixel images in your Notes app.
+    </p>
+
+    <div class="gallery">
+  <!-- Dino pair -->
+  <div class="card-group">
+    <div class="card">
+      <img src="images/Dino.png" alt="Bitmap Dino">
+      <div class="content">
+        <h3>Dino</h3>
+        <p style="color: antiquewhite;"><strong>P1</strong></p>
+        <p style="color: antiquewhite;">23 23</p>
+        <p style="color: antiquewhite;">
+          <small>These numbers represent the width and height of your pixel array. 
+          Zeros = white, Ones = black.</small>
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/DinoTextCode.png" alt="Bitmap Dino code in Notes">
+      <div class="content"></div>
+    </div>
+  </div>
+
+  <!-- TV pair -->
+  <div class="card-group">
+    <div class="card">
+      <img src="images/TV.png" alt="Bitmap TV">
+      <div class="content">
+        <h3>TV</h3>
+        <p style="color: antiquewhite;"><strong>P3</strong></p>
+        <p style="color: antiquewhite;">14 14 225</p>
+        <p style="color: antiquewhite;">
+          <small>The third number sets the max hue value. 
+          Each pixel has 3 values (R, G, B). 
+          White = 225 225 225, Black = 0 0 0.</small>
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/TVtextcode.png" alt="Bitmap TV code in Notes">
+      <div class="content"></div>
+    </div>
+  </div>
+</div>
+
+    <p class="note">
+      💾 Make sure to save the file as a <code>.pbm</code> (pixel bitmap) so it can be opened in PhotoShop or similar editors.
+    </p>
+  </section>
+
+<section class="site-build">
+  <h2>How I Built This Website</h2>
+
+  <div class="code-showcase">
+    <div class="screenshot">
+      <img src="images/homepageShot.png" alt="Screenshot of homepage">
+      <p class="caption">Homepage Layout</p>
+    </div>
+
+    <div class="code-block">
+<pre><code class="language-html">
+&lt;header&gt;
+  &lt;h1&gt;Code Showcase&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+    &lt;a href="class.html"&gt;Class Works&lt;/a&gt;
+    &lt;a href="glitch.html"&gt;Glitch&lt;/a&gt;
+    &lt;a href="showcase.html"&gt;Showcase&lt;/a&gt;
+    &lt;a href="webBuild.html"&gt;Web Build&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+&lt;main class="home"&gt;
+  &lt;section class="intro"&gt;
+    &lt;img src="images/starCat.gif" height="200" alt="blinking glitch cat" /&gt;
+    &lt;p&gt;
+      HTML and CSS...
+    &lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+</code></pre>
+<p class="caption">HTML structure for the header</p>
+    </div>
+  </div>
+
+  <div class="code-showcase">
+    <div class="screenshot">
+      <img src="images/galleryCard.png" alt="Screenshot of card design" height="300">
+      <p class="caption">Gallery Card</p>
+    </div>
+
+    <div class="code-block">
+      <pre><code class="language-css">
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+      </code></pre>
+      <p class="caption">CSS styling for gallery cards</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+    <p>2025 Hayden Forest — Built with HTML and CSS</p>
+  </footer>
+</main>
+</body>
+</html>

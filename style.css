@@ -1,0 +1,217 @@
+/* =========================
+   Reset + Base Styles
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f6f9f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+main {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto; /* centers main content */
+}
+
+/* =========================
+   Header & Navigation
+========================= */
+header {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, darkolivegreen, #4d6b47);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  z-index: 1000;
+  transition: top 0.4s ease;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8),
+               0 0 20px rgba(255, 255, 255, 0.6),
+               0 0 30px rgba(255, 255, 255, 0.4);
+}
+
+header p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #dfffdc;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fffa9e;
+}
+
+/* =========================
+   Intro Section
+========================= */
+.home {
+  text-align: center;
+  padding: 2rem;
+}
+
+.home img {
+  display: block;
+  margin: 0 auto 1.5rem;
+}
+
+.home p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* =========================
+   Gallery / Cards
+========================= */
+.gallery,
+.code-showcase {
+  display: grid;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.gallery {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.code-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  text-align: center;
+  transition: opacity 0.5s;
+}
+
+.card:hover .content {
+  opacity: 1;
+}
+
+.content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #9eff8a;
+}
+
+.content p {
+  font-size: 1rem;
+  max-width: 90%;
+}
+
+/* =========================
+   Section Styling
+========================= */
+.bitmap-section,
+.site-build {
+  padding: 2rem;
+  text-align: center;
+}
+
+.bitmap-section h2,
+.site-build h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.bitmap-section p,
+.site-build p {
+  margin-bottom: 1rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #3d3d3d;
+}
+
+.note {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* =========================
+   Screenshots / Code Blocks
+========================= */
+.screenshot img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.code-block {
+  flex: 1;
+  min-width: 300px;
+  background: #2d2d2d;
+  color: #f8f8f2;
+  text-align: left;
+  padding: 1rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: monospace;
+}
+
+.caption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  width: 100%;
+  background: linear-gradient(135deg, darkolivegreen, #4d6b47);
+  color: #fff;
+  text-align: left;
+  padding: 1rem;
+  z-index: 1000;
+}

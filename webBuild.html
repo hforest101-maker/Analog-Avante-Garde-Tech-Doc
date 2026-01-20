@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Build</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>How to Build a Website with HTML & CSS</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="class.html">Class</a>
+      <a href="glitch.html">Glitch</a>
+      <a href="showcase.html">Showcase</a>
+      <a href="webBuild.html">Web Build</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Step 1: Set Up Your Tools</h2>
+      <p>
+        For this project, we'll use <strong>Visual Studio Code</strong>, a free code editor.
+        You can download it from the official website. In addition, we'll install:
+      </p>
+      <ul>
+        <li><strong>Live Share</strong> – to collaborate with classmates in real time.</li>
+        <li><strong>Live Preview</strong> – to see changes as you edit your code.</li>
+      </ul>
+      <img src="images/vsLogo.png" height="150" alt="Visual Studio Code logo">
+      <img src="images/vsShare.png" height="150" alt="Live Share extension">
+      <img src="images/vsPreview.png" height="150" alt="Live Preview extension">
+    </section>
+
+    <section>
+      <h2>Step 2: The HTML Skeleton</h2>
+      <p>
+        Every webpage starts with a skeleton of HTML tags that give structure
+        to the content. Here’s the basic template I used:
+      </p>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+  &lt;p&gt;This is my first page built with HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+      <p>
+        The <code>&lt;head&gt;</code> section contains information about the page (like the title),
+        while the <code>&lt;body&gt;</code> contains everything you actually see on the screen.
+        In Visual Studio Code, this will be generated for you in any .html file by typing an ! and hitting tab when you open the file.</p>
+    </section>
+<br>
+    <section>
+      <h2>Step 3: Adding a Header and Navigation</h2>
+      <p>
+        To make it easy to move between pages, add a <code>&lt;header&gt;</code> with navigation links:
+      </p>
+      <pre>
+&lt;header&gt;
+  &lt;h1&gt;My Project&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+    &lt;a href="class.html"&gt;Class&lt;/a&gt;
+    &lt;a href="glitch.html"&gt;Glitch&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+      </pre>
+      <img src="images/headershot.png" alt="Screenshot of my site header" style="max-width:100%;">
+    </section>
+<br>
+    <section>
+      <h2>Step 4: Styling with CSS</h2>
+      <p style="font-style: italic;">
+        CSS (Cascading Style Sheets) changes the look of HTML. For example, this CSS rule
+        makes the header dark green with white text:
+      </p>
+      <pre>
+header {
+  background-color: darkolivegreen;
+  color: white;
+  padding: 1rem;
+}
+      </pre>
+      <p style="font-style: italic;">
+        Separating structure (HTML) from style (CSS), makes it easier to organize and update code across multiple pages.
+      </p>
+    </section>
+<br>
+    <section>
+      <h2>Step 5: Building the Pages</h2>
+      <p>
+        Repeat these steps to build all of your pages:
+      </p>
+      <ul>
+        <li><strong>Home</strong> – Introduction and overview of HTML/CSS.</li>
+        <li><strong>Class</strong> – Collaborative gallery of glitched images.</li>
+        <li><strong>Glitch</strong> – Instructions for making a glitch effect.</li>
+        <li><strong>Showcase</strong> – Individual project highlights.</li>
+        <li><strong>Web Build</strong> – This technical document.</li>
+      </ul>
+    </section>
+<br>
+    <section>
+      <h2>Step 6: Final Result</h2>
+      <p>
+        Here’s a screenshot of the finished site:
+      </p>
+      <img src="images/homepageShot.png" alt="Screenshot of final website" style="max-width:100%;">
+    </section>
+  </main>
+  <footer>
+    <p>2025 Hayden Forest — Built with HTML and CSS</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glitch</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.jpg" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    .warning {
+      color: #b22222;
+      font-weight: bold;
+      background: #fff0f0;
+      padding: 0.5rem;
+      border-left: 4px solid #b22222;
+      margin-bottom: 1rem;
+    }
+    figure {
+      margin: 1rem auto;
+      max-width: 90%;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    figcaption {
+      font-size: 0.9rem;
+      color: #444;
+      margin-top: 0.5rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Glitch Effect in Hexed.it</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="class.html" class="active">Class</a>
+      <a href="glitch.html">Glitch</a>
+      <a href="showcase.html">Showcase</a>
+      <a href="webBuild.html">Web Build</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Step 0: Prepare Your Image</h2>
+      <p>You can use a personal image or download one from an archive like The Met website.</p>
+      <p class="warning">⚠️ Make a backup! If glitching goes wrong, the original image may be impossible to restore.</p>
+    </section>
+
+    <section>
+      <h2>Step 1: Open Hexed.it</h2>
+      <figure>
+        <a href="https://hexed.it/" target="_blank">
+          <img src="images/Hexed-itOpen.png" alt="Hexed.it website screenshot">
+        <figcaption>Open Hexed.it in your browser</figcaption>
+        </a>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Step 2: Upload Your Image</h2>
+      <figure>
+        <img src="images/hexOpenFile.png" alt="File upload in Hexed.it">
+        <figcaption>Select your image file to open in Hexed.it</figcaption>
+      </figure>
+      <figure>
+        <img src="images/HexPrevDrop.png" alt="Live Preview Tools dropdown">
+        <figcaption>Open Live Preview under Tools - File Type: Image</figcaption>
+      </figure>
+      <figure>
+        <img src="images/hexLivePrev.png" alt="Live Preview Window">
+        <figcaption>Live Preview window shows your image as you edit the code</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Step 3: Locate Important Code</h2>
+      <figure>
+        <img src="images/hexFFDA.png" alt="Search tab in Hexed.it">
+        <figcaption>Use the search tab to find FF DA and skip the next 30-ish lines</figcaption>
+      </figure>
+      <p>The image data is stored in the top portion of the code. Editing before this line may prevent your image from loading.</p>
+    </section>
+
+    <section>
+      <h2>Step 4: Edit Your Image</h2>
+      <p>To create your glitch effect try:</p>
+      <ul>
+        <li>Deleting lines</li>
+        <li>Replacing code</li>
+        <li>Copy & pasting sections</li>
+        <li>Typing hex codes (e.g., <code>#5000FF</code>) to change colors.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Step 5: Save Your Glitched Image</h2>
+      <figure>
+        <img src="Image Playground/Spidermen.jfif" alt="Original Multiverse Spidermen">
+        <figcaption>Before</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Spidermen.jfif" alt="Glitched Multiverse Spidermen">
+        <figcaption>After</figcaption>
+      </figure>
+      <p>Once saved, your glitched image is ready to showcase!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>2025.Hayden Forest — Built with HTML and CSS</p>
+  </footer>
+</body>
+</html>
